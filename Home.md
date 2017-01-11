@@ -20,6 +20,11 @@
       <td>789 Park Ave.</td>
       <td>Lincoln</td>
    </tr>  
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
 
 2. 服务端错误码
  * n2t错误码
