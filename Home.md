@@ -1,30 +1,18 @@
 ### 云知声云平台教育错误码整理列表
 
-1. 引擎错错误码  
-<table class="table table-bordered table-striped table-condensed">  
-   <tr>
-      <td>John</td>
-      <td>Smith</td>
-      <td>123 Main St.</td>
-      <td>Springfield</td>
-   </tr>
-   <tr>
-      <td>Mary</td>
-      <td>Jones</td>
-      <td>456 Pine St.</td>
-      <td>Dover</td>
-   </tr>
-   <tr>
-      <td>Jim</td>
-      <td>Baker</td>
-      <td>789 Park Ave.</td>
-      <td>Lincoln</td>
-   </tr>  
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+1. 引擎错误码  
+
+
+
+
+| 错误码（十六进制） | 错误码（十进制） | 错误码含义 | 错误码备注 |
+| --- | --- | --- | --- |
+| 0x0000E001 | 12345 | 连接引擎服务失败 |
+| 0x0000E006 | 12345 | 传给引擎服务的用户文本全是生词 |
+| 0x0000E007 | 12345 | 传给引擎服务的用户文本过长 |
+| 0x0000E008 | 12345 | 开放题型格式错误或者其他引擎返回错误 | 当出现此错误码，日志等级设置为error |
+
+
 
 2. 服务端错误码
  * n2t错误码
