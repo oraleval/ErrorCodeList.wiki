@@ -1,10 +1,10 @@
 ##<a name=head></a> 教育云平台错误码整理
 
 
-* [引擎错误码](https://github.com/oraleval/ErrorCodeList/wiki/%E4%BD%A0%E5%A5%BD)
+* [引擎错误码](#engine)
 * [服务端错误码](#sever)
   * [n2t错误码](#n2t)
-  * [私有协议前端错误码](#eval_front)
+  * [私有协议前端错误码](#eval_front)``* 1. ``
   * [HTTP协议前端错误码](#HTTP_front)
   * [转码服务错误码](#transcode)
 * [SDK错误码](#SDK)
