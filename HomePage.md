@@ -1,4 +1,4 @@
-##<a name=head></a> 云知声云平台教育错误码整理列表
+##<a name=head></a> 云平台教育错误码整理
 
 
 * [引擎错误码](https://github.com/oraleval/ErrorCodeList/wiki/%E4%BD%A0%E5%A5%BD)
