@@ -1,5 +1,5 @@
 
-###<a name=record></a> iOS/Android SDK ErrorCode 
+### <a name=record></a> iOS/Android SDK ErrorCode 
 
 
 >| 错误码（十进制） | 错误码（十六进制） |错误码含义 | 错误码备注 |
@@ -33,7 +33,7 @@
 
 
 
-###<a name=record></a> 根据错误码判断是否需要重新录音 
+### <a name=record></a> 根据错误码判断是否需要重新录音 
 
 
 >| 错误码（十进制） | 错误码（十六进制） |错误码含义 | 能否获取opus数据 |
